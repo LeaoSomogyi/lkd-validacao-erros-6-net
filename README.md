@@ -513,10 +513,21 @@ descarte a primeira, que inclui o aquecimento. `cpus: "2"` e `mem_limit: 1g` sã
 
 ### Resultados
 
-| Configuração | req/s | p95 `get-ok` | p95 `invalid` | p95 `not-found` | p95 `duplicate` | p95 `malformed` |
+**ASP.NET Core 10 + DataAnnotations**
+
+| Rodada | req/s | p95 `get-ok` | p95 `invalid` | p95 `not-found` | p95 `duplicate` | p95 `malformed` |
 |---|---|---|---|---|---|---|
-| ASP.NET Core 10 + DataAnnotations | _(preenchido após a validação local)_ | | | | | |
-| ASP.NET Core 10 + FluentValidation | _(preenchido após a validação local)_ | | | | | |
+| Fria (mediana usada no artigo) | 23.833 | 4,6 ms | 3,1 ms | 4,7 ms | 4,8 ms | 3,2 ms |
+| Quente | 24.076 | 3,4 ms | 2,5 ms | 3,5 ms | 3,8 ms | 2,5 ms |
+
+**ASP.NET Core 10 + FluentValidation**
+
+| Rodada | req/s | p95 `get-ok` | p95 `invalid` | p95 `not-found` | p95 `duplicate` | p95 `malformed` |
+|---|---|---|---|---|---|---|
+| Fria (mediana usada no artigo) | 22.327 | 5,1 ms | 3,5 ms | 5,2 ms | 5,5 ms | 3,5 ms |
+| Quente | 21.853 | 3,7 ms | 2,7 ms | 3,8 ms | 4,0 ms | 2,8 ms |
+
+Medianas das rodadas 2 a 5 (5 rodadas, `down -v` entre elas; a quente é a segunda carga no mesmo container), 21/12/2026, Apple M5, Docker 29.9.3, k6 v2.4.0, 2 CPUs e 1 GB por app, .NET 10.0.16.
 
 ## 15. Estrutura de pastas
 
