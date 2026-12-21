@@ -1,0 +1,2 @@
+# LF em todo lugar: o smoke.sh roda no Linux do CI e precisa ser idêntico, byte a byte, ao do repo Java.
+* text=auto eol=lf

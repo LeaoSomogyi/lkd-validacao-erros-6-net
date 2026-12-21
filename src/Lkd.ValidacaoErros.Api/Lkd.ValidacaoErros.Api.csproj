@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!-- TargetFramework (net10.0), Nullable e ImplicitUsings vêm do Directory.Build.props. -->
+  <PropertyGroup>
+    <RootNamespace>Lkd.ValidacaoErros.Api</RootNamespace>
+    <AssemblyName>Lkd.ValidacaoErros.Api</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      Sem Version: a versão vem do Directory.Packages.props (CPM).
+      DataAnnotations e ProblemDetails não aparecem aqui: já vêm no framework compartilhado do ASP.NET Core.
+    -->
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+    <PackageReference Include="MongoDB.Driver" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" />
+  </ItemGroup>
+
+</Project>

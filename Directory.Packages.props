@@ -1,0 +1,31 @@
+<Project>
+  <!--
+    Central Package Management (CPM): as VERSÕES dos pacotes NuGet ficam só aqui.
+    Nos .csproj vai apenas <PackageReference Include="..." /> (sem Version).
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup Label="API">
+    <!--
+      Peça 2: as regras em código. Só o núcleo e o registro no container.
+      O FluentValidation.AspNetCore (que ligava tudo ao MVC sozinho) está DEPRECIADO e não entra aqui: quem faz a
+      ligação é o FluentValidationActionFilter, à mão. Ver "DataAnnotations ou FluentValidation?" no README.
+    -->
+    <PackageVersion Include="FluentValidation" Version="12.2.0" />
+    <PackageVersion Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
+    <PackageVersion Include="MongoDB.Driver" Version="3.14.2" />
+    <!-- Documento OpenAPI nativo. Linha 10.x (acompanha o runtime): a 11.x só tem target net11.0. -->
+    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+    <!-- Só a UI (arquivos estáticos); quem gera o documento é o pacote acima. -->
+    <PackageVersion Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.1" />
+  </ItemGroup>
+
+  <ItemGroup Label="Testes">
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.16" />
+  </ItemGroup>
+</Project>

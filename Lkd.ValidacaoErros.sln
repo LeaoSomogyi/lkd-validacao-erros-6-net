@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36000.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{93E1322D-0EB1-4F6B-AF7B-BBAF29ADCF3E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{93D426EE-581C-4559-B986-01037A175F2A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{5F40428E-3AD6-43C2-9DFC-C65D9ADF77D5}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+		docker-compose.yml = docker-compose.yml
+		Dockerfile = Dockerfile
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Lkd.ValidacaoErros.Api", "src\Lkd.ValidacaoErros.Api\Lkd.ValidacaoErros.Api.csproj", "{E657ED8F-7BCC-49B0-99E6-22EB52FB1D75}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Lkd.ValidacaoErros.Tests", "tests\Lkd.ValidacaoErros.Tests\Lkd.ValidacaoErros.Tests.csproj", "{8A39A74B-D321-4114-86D8-92B42F599813}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E657ED8F-7BCC-49B0-99E6-22EB52FB1D75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E657ED8F-7BCC-49B0-99E6-22EB52FB1D75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E657ED8F-7BCC-49B0-99E6-22EB52FB1D75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E657ED8F-7BCC-49B0-99E6-22EB52FB1D75}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A39A74B-D321-4114-86D8-92B42F599813}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A39A74B-D321-4114-86D8-92B42F599813}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A39A74B-D321-4114-86D8-92B42F599813}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A39A74B-D321-4114-86D8-92B42F599813}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E657ED8F-7BCC-49B0-99E6-22EB52FB1D75} = {93E1322D-0EB1-4F6B-AF7B-BBAF29ADCF3E}
+		{8A39A74B-D321-4114-86D8-92B42F599813} = {93D426EE-581C-4559-B986-01037A175F2A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2492513-C6DD-4D1C-B3D3-26A07DB5E314}
+	EndGlobalSection
+EndGlobal
